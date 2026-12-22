@@ -30,6 +30,13 @@ updates:
       prefix: chore
       include: scope
     groups:
+      eslint:
+        dependency-type: development
+        patterns:
+          - eslint
+          - eslint-*
+          - '@eslint/*'
+          - '@stylistic/*'   
       commitlint:
         dependency-type: development
         patterns:
@@ -40,3 +47,4 @@ updates:
         patterns:
           - semantic-release
           - '@devpow112/semantic-release-*'
+          
