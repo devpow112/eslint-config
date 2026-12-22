@@ -46,4 +46,3 @@ updates:
         patterns:
           - semantic-release
           - '@devpow112/semantic-release-*'
-          
