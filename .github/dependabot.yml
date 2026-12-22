@@ -30,6 +30,12 @@ updates:
       prefix: chore
       include: scope
     groups:
+      eslint:
+        patterns:
+          - eslint
+          - eslint-*
+          - '@eslint/*'
+          - '@stylistic/*'   
       commitlint:
         dependency-type: development
         patterns:
