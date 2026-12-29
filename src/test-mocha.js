@@ -3,7 +3,7 @@ import { nodeConfigs } from './node.js';
 import pluginChaiFriendly from 'eslint-plugin-chai-friendly';
 import pluginMocha from 'eslint-plugin-mocha';
 
-export const testConfigs = defineConfig([
+export const testMochaConfigs = defineConfig([
   ...nodeConfigs,
   pluginMocha.configs.recommended,
   pluginChaiFriendly.configs.recommendedFlat,
