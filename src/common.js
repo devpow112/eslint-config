@@ -16,7 +16,13 @@ export const commonConfigs = defineConfig([{
   extends: [
     'js/recommended'
   ],
+  settings: {
+    'import/resolver': {
+      typescript: true
+    }
+  },
   rules: {
+    ...pluginImport.flatConfigs.recommended.rules,
     'arrow-body-style': 'off',
     'no-shadow': ['error', { builtinGlobals: true, hoist: 'all' }],
     'no-duplicate-imports': 'error',
