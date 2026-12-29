@@ -21,7 +21,7 @@ export const commonConfigs = defineConfig([{
     'no-shadow': ['error', { builtinGlobals: true, hoist: 'all' }],
     'no-duplicate-imports': 'error',
     'no-underscore-dangle': 'off',
-    'no-unused-expressions': 'off',
+    'no-unused-expressions': 'error',
     'no-useless-constructor': 'error',
     'no-var': 'error',
     'prefer-arrow-callback': 'error',
