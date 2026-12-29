@@ -21,11 +21,11 @@
     "src/**/*.js"
   ],
   "scripts": {
-    "fix": "run-s -s fix:js fix:md fix:pkg",
+    "fix": "npm run -s fix:js && npm run -s fix:md && npm run -s fix:pkg",
     "fix:js": "npm run -s lint:js -- --fix",
     "fix:md": "npm run -s lint:md -- --fix",
     "fix:pkg": "npm pkg fix && sort-package-json",
-    "lint": "run-s -s lint:git lint:js lint:md lint:pkg",
+    "lint": "npm run -s lint:git && npm run -s lint:js && npm run -s lint:md && npm run -s lint:pkg",
     "lint:git": "commitlint --from origin/main --to HEAD",
     "lint:js": "eslint",
     "lint:md": "markdownlint . --ignore-path .gitignore",
@@ -46,8 +46,6 @@
     "@devpow112/semantic-release-config": "^4",
     "@eslint/compat": "^2",
     "markdownlint-cli": "^0.49",
-    "npm-run-all": "^4",
-    "rimraf": "^6",
     "semantic-release": "^25",
     "sort-package-json": "^4"
   },
