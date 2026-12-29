@@ -1,6 +1,6 @@
 {
   "name": "@devpow112/eslint-config",
-  "version": "4.1.23",
+  "version": "5.0.0",
   "description": "Shareable eslint configuration",
   "keywords": [
     "eslint-config"
