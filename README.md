@@ -3,7 +3,7 @@
 [![License][License Badge]](LICENSE)
 [![Version][Version Badge]][Version Package]
 [![Release][Release Badge]][Release Workflow]
-[![Node Version][Node Version Badge]](package.json#L56)
+[![Node Version][Node Version Badge]](package.json)
 
 Shareable eslint configuration.
 
