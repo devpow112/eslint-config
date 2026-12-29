@@ -7,14 +7,7 @@ export const nodeConfigs = defineConfig([
   {
     files: ['**/*.js'],
     languageOptions: {
-      parserOptions: {
-        ecmaVersion: 'latest',
-        sourceType: 'module'
-      },
-      globals: {
-        ...globals.node,
-        ...globals.es2023
-      }
+      globals: globals.node
     }
   }
 ]);
