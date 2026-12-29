@@ -16,30 +16,11 @@ npm i -D @devpow112/eslint-config
 ## Usage
 
 The shareable config can be configured in the [ESLint Configuration] file. There
-are currently 2 config types `nodeConfigs` and `testConfigs`. They will work for
-both `commonjs` and `module` based set-ups.
-
-### `commonjs`
+are currently 3 config types `nodeConfigs`, `testNodeConfigs` (for the Node.js
+test runner) and `testMochaConfigs` (for Mocha).
 
 ```js
-const { nodeConfigs, testConfigs } = require('@devpow112/eslint-config');
-const { defineConfig } = require('eslint/config');
-const { includeIgnoreFile } = require('@eslint/compat');
-const { resolve } = require('node:path');
-
-const gitignorePath = resolve(__dirname, '.gitignore');
-
-module.exports = defineConfig([
-  includeIgnoreFile(gitignorePath),
-  ...nodeConfigs,
-  ...testConfigs
-]);
-```
-
-### `modules`
-
-```js
-import { nodeConfigs, testConfigs } from './src/index.js';
+import { nodeConfigs, testNodeConfigs } from '@devpow112/eslint-config';
 import { defineConfig } from 'eslint/config';
 import { fileURLToPath } from 'node:url';
 import { includeIgnoreFile } from '@eslint/compat';
@@ -49,7 +30,7 @@ const gitignorePath = fileURLToPath(new URL('.gitignore', import.meta.url));
 export default defineConfig([
   includeIgnoreFile(gitignorePath),
   ...nodeConfigs,
-  ...testConfigs
+  ...testNodeConfigs
 ]);
 ```
 
