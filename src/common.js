@@ -48,10 +48,15 @@ export const commonConfigs = defineConfig([{
     'import/no-absolute-path': 'error',
     '@stylistic/array-bracket-spacing': ['error', 'never'],
     '@stylistic/arrow-parens': ['error', 'as-needed'],
+    '@stylistic/arrow-spacing': 'error',
+    '@stylistic/block-spacing': 'error',
+    '@stylistic/brace-style': ['error', '1tbs', { allowSingleLine: false }],
     '@stylistic/comma-dangle': ['error', 'never'],
     '@stylistic/comma-spacing': ['error', { before: false, after: true }],
+    '@stylistic/eol-last': 'error',
     '@stylistic/implicit-arrow-linebreak': 'off',
     '@stylistic/indent': ['error', 2, { SwitchCase: 1 }],
+    '@stylistic/key-spacing': 'error',
     '@stylistic/keyword-spacing': 'error',
     '@stylistic/linebreak-style': ['error', 'unix'],
     '@stylistic/max-len': 'error',
@@ -61,16 +66,20 @@ export const commonConfigs = defineConfig([{
     '@stylistic/no-multiple-empty-lines': [
       'error', { max: 1, maxEOF: 1, maxBOF: 0 }
     ],
+    '@stylistic/no-trailing-spaces': 'error',
     '@stylistic/object-curly-spacing': ['error', 'always'],
     '@stylistic/padded-blocks': ['error', 'never'],
+    '@stylistic/quote-props': ['error', 'as-needed'],
     '@stylistic/quotes': [
       'error', 'single', { allowTemplateLiterals: 'always' }
     ],
     '@stylistic/semi': ['error', 'always'],
     '@stylistic/semi-spacing': ['error', { before: false, after: true }],
+    '@stylistic/space-before-blocks': 'error',
     '@stylistic/space-before-function-paren': [
       'error', { anonymous: 'never', named: 'never', asyncArrow: 'always' }
     ],
+    '@stylistic/space-infix-ops': 'error',
     '@stylistic/spaced-comment': ['error', 'always']
   }
 }]);
