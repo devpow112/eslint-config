@@ -68,6 +68,15 @@ npm run lint:md
 npm run lint:pkg
 ```
 
+### Testing
+
+Execute tests via `npm`.
+
+```console
+# lint
+npm test
+```
+
 ### Fixing
 
 Execute automatic fixers via `npm`.

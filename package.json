@@ -29,7 +29,8 @@
     "lint:git": "commitlint --from origin/main --to HEAD",
     "lint:js": "eslint",
     "lint:md": "markdownlint . --ignore-path .gitignore",
-    "lint:pkg": "sort-package-json --check"
+    "lint:pkg": "sort-package-json --check",
+    "test": "npm run -s lint"
   },
   "dependencies": {
     "@eslint/js": "^9",
