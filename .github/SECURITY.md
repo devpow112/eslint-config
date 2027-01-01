@@ -8,8 +8,8 @@ Currently only the latest stream is supported.
 
 | Version | Supported          |
 | ------- | ------------------ |
-|  5.0.x  | :white_check_mark: |
-|  < 5.0  | :x:                |
+|  6.0.x  | :white_check_mark: |
+|  < 6.0  | :x:                |
 
 <!-- supported-versions-end -->
 
